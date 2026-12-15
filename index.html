@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>わが家のこどもNISA 家族会議シート</title>
+<style>
+:root{--bg:#fff8fa;--card:#fff;--text:#262a33;--sub:#5d6472;--line:#e3d6db;--main:#2b3a5c;--accent:#e86f8f;--ok:#1b7a3d;--hd:#b0486a;--warn:#b23b1e;--warnbg:#fff6f2}
+@media (prefers-color-scheme: dark){:root{--bg:#15131a;--card:#1f1c26;--text:#ece8f0;--sub:#aaa3b6;--line:#3a3445;--main:#9fb4e6;--accent:#f08aa5;--ok:#6cd391;--hd:#f08aa5;--warn:#f08f72;--warnbg:#2a1d1a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+header{background:var(--main);color:#fff;padding:28px 16px}
+@media (prefers-color-scheme: dark){header{background:#2a3350}}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header .wrap{padding:0}
+h1{margin:0 0 6px;font-size:1.6rem;line-height:1.4}
+header p{margin:0;opacity:.92}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 16px}
+nav a{white-space:nowrap;padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:.92rem}
+section{padding:28px 0 8px;scroll-margin-top:56px}
+h2{font-size:1.3rem;border-left:6px solid var(--accent);padding-left:10px;margin:0 0 10px;line-height:1.4}
+.note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0;color:var(--sub);font-size:.95rem}
+.note strong{color:var(--text)}
+.note.warn{border-color:var(--warn);background:var(--warnbg)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0}
+.card h3{margin:0 0 6px;font-size:1.08rem;line-height:1.5;color:var(--hd)}
+a.dl,button.reset{display:inline-block;font:inherit;font-size:.95rem;padding:9px 16px;border-radius:8px;border:0;background:var(--ok);color:#fff;cursor:pointer;text-decoration:none;margin:4px 8px 4px 0}
+button.reset{background:transparent;color:var(--text);border:1px solid var(--line)}
+h3.cg{font-size:1.05rem;margin:1.4em 0 .4em;color:var(--hd)}
+p.cl{margin:.3em 0 .6em;color:var(--sub);font-size:.93rem}
+ul.chk{list-style:none;padding:0;margin:0 0 .8em}
+ul.chk li{padding:.45em .2em;border-bottom:1px solid var(--line)}
+ul.chk label{display:flex;gap:.6em;align-items:flex-start;cursor:pointer}
+ul.chk input[type=checkbox]{margin-top:.38em;width:1.15em;height:1.15em;flex:none}
+ul.chk input[type=checkbox]:checked + span{color:var(--sub);text-decoration:line-through;text-decoration-thickness:1px}
+ul.chk .blank{flex:1}
+.radios{display:flex;flex-wrap:wrap;gap:6px 18px;margin:6px 0 8px}
+.radios label{cursor:pointer}
+.fld,.memo{display:block;margin:10px 0}
+.fld>span:first-child,.memo>span{display:block;font-size:.93rem;color:var(--sub);margin-bottom:2px}
+.fld .in{display:flex;align-items:center;gap:6px}
+.fld em{font-style:normal;color:var(--sub)}
+input[type=text],textarea{width:100%;font:inherit;font-size:1rem;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.tbl{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{color:var(--sub);font-weight:700;white-space:nowrap}
+td.w{white-space:nowrap}
+table.rec{min-width:560px}
+table.rec td{padding:4px}
+.progress{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:10px 0;font-size:.95rem;display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:space-between}
+footer{padding:28px 0 60px;color:var(--sub);font-size:.9rem}
+.std{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--text)}
+@media (max-width:480px){h1{font-size:1.35rem}th,td{padding:7px 8px}}
+@media print{header,nav,.btns,.progress{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>わが家のこどもNISA 家族会議シート</h1>
+<p>『マンガでわかる こどもNISAって、今のNISAと何が違うの？』読者特典（2026年12月時点）</p>
+</div></header>
+<nav><div class="wrap"><a href="#pdf">PDF</a><a href="#s1">シート1 判断の軸</a><a href="#s2">シート2 引き出し</a><a href="#s3">シート3 祖父母のお金</a><a href="#s4">シート4 口座づくり</a></div></nav>
+<main class="wrap">
+
+<section id="top">
+<div class="note warn"><strong>はじめにお読みください。</strong>このシートは、制度の整理と記録のための書き込み用です。どの商品をいくら買うか等の個別の投資のご相談、贈与税・申告などの税務のご相談、法律のご相談にはお答えできません。ご自身の状況は、証券会社・税務署・税理士など専門家にお問い合わせください。</div>
+<div class="note">2026年12月時点の情報です。最新は各社・公式ページで確認してください。</div>
+</section>
+
+<section id="pdf">
+<h2>書き込み用のPDF（A4・5ページ）</h2>
+<p>家族で話しながら書き込めるシートです。判断の軸チェック、引き出しのルール早見表、祖父母からのお金の記録メモ、口座づくりチェックリストの4つが入っています。印刷して、ペンで書き込んで使えます。</p>
+<div class="btns"><a class="dl" href="files/bonus_worksheet.pdf" download>家族会議シート（PDF）をダウンロード</a></div>
+</section>
+
+<section id="web">
+<h2>このページに直接書き込む</h2>
+<p>スマホのまま書き込めます。書いた内容は、この端末のこのブラウザの中にだけ残ります（ほかの端末やほかの人には共有されません。ブラウザの設定によっては残りません）。</p>
+<div class="progress"><span>チェック済み：<strong id="done">0</strong></span><button class="reset" type="button" id="reset">書き込みをすべて消す</button></div>
+</section>
+
+<section id="s1"><h2>シート1　判断の軸チェック</h2>
+<p>家庭ごとに答えは違います。3つの軸を、家族で書き出してみましょう。</p>
+<article class="card"><h3>軸1　使う時期</h3>
+<p>このお金を、高校３年生の１月ごろまでに使いそうですか？（引き出せるのは、原則、高校３年生の１月ごろから）</p>
+<div class="radios">
+<label><input type="radio" name="axis1" value="yes" data-keep="a1y"> はい（使いそう）</label>
+<label><input type="radio" name="axis1" value="no" data-keep="a1n"> いいえ（使わない）</label>
+<label><input type="radio" name="axis1" value="unk" data-keep="a1u"> まだわからない</label></div>
+<label class="fld"><span>使いそうな予定・時期</span><span class="in"><input type="text" inputmode="text" data-keep="a1t"></span></label></article>
+<article class="card"><h3>軸2　自分の枠の空き</h3>
+<p>今のNISA（１８歳以上）は、年間最大３６０万円・総額１，８００万円まで。いま、どのくらい使っていますか？</p>
+<label class="fld"><span>今の年間の積立額</span><span class="in"><input type="text" inputmode="text" data-keep="a2y"><em>円</em></span></label><label class="fld"><span>これまでの合計</span><span class="in"><input type="text" inputmode="text" data-keep="a2s"><em>円</em></span></label></article>
+<article class="card"><h3>軸3　毎月回せる金額</h3>
+<p>こどもNISAの年間上限は６０万円（月に直すと５万円）。上限いっぱいにする必要はありません。家計に無理のない額を書きましょう。</p>
+<label class="fld"><span>毎月回せる金額</span><span class="in"><input type="text" inputmode="text" data-keep="a3m"><em>円</em></span></label></article>
+<div class="note">親本人のNISAとこどもNISAは、別の口座・別の枠なので、どちらか一つを選ぶ話ではなく、回せる金額の配分を考えます。なお、こどもNISAの600万円は、18歳以降のNISA（1,800万円）の中に含まれます。</div>
+<label class="memo"><span>気づいたこと・家族のメモ</span><textarea rows="4" data-keep="s1memo"></textarea></label>
+<h3 class="cg">次の家族会議までにやること</h3>
+<ul class="chk"><li><label><input type="checkbox" aria-label="やることを済ませた" id="t1"><span class="blank"><input type="text" data-keep="todo" aria-label="次の家族会議までにやること"></span></label></li><li><label><input type="checkbox" aria-label="やることを済ませた" id="t2"><span class="blank"><input type="text" data-keep="todo" aria-label="次の家族会議までにやること"></span></label></li><li><label><input type="checkbox" aria-label="やることを済ませた" id="t3"><span class="blank"><input type="text" data-keep="todo" aria-label="次の家族会議までにやること"></span></label></li></ul>
+</section>
+
+<section id="s2"><h2>シート2　引き出しのルール早見表</h2>
+<p>「１２歳から自由に引き出せる」は誤解です。原則と例外を確認しましょう。</p>
+<div class="tbl"><table><tr><th>ルール</th><th>内容</th></tr>
+<tr><td class="w"><strong>原則</strong></td><td>３月３１日に１８歳である年の１月１日以降（一般的に高校３年生の１月ごろ）から引き出せます。</td></tr>
+<tr><td class="w"><strong>例外</strong></td><td>小学６年生の１月以降は、本人の教育費・生活費に充てる場合に限り、一定の手続きをして課税なしで引き出せます。本人の同意書面と親権者の申出書が必要です。このほか、災害による住宅の全壊など、一定の場合にも手続きのうえ引き出せます。</td></tr>
+<tr><td class="w"><strong>ルール違反</strong></td><td>ルールに反して引き出すと、口座を作ってからの利益に２０％の税金がかかり、口座もなくなります。</td></tr></table></div>
+<h3 class="cg">わが家の時期を書き込みましょう</h3>
+<label class="fld"><span>お子さんの生まれた年月</span><span class="in"><input type="text" inputmode="text" data-keep="b1"></span></label>
+<label class="fld"><span>小学６年生の１月（例外が始まる時期）</span><span class="in"><input type="text" inputmode="text" data-keep="b2"></span></label>
+<label class="fld"><span>高校３年生の１月ごろ（原則、引き出せる時期）</span><span class="in"><input type="text" inputmode="text" data-keep="b3"></span></label>
+<label class="fld"><span>その年の１月１日に１８歳の年（自動で今のNISAへ移行）</span><span class="in"><input type="text" inputmode="text" data-keep="b4"></span></label>
+<p class="cl">※ 同じ学年でも、生まれた日によって時期がずれます。早生まれは、引き出せる時期が先に来て、今のNISAへの移行はその１年後になります。正確な時期は、お子さんの誕生日をもとに、利用する会社の案内で確認してください。</p>
+<label class="memo"><span>家族のメモ</span><textarea rows="5" data-keep="s2memo"></textarea></label>
+</section>
+
+<section id="s3"><h2>シート3　祖父母からのお金を入れる記録メモ</h2>
+<p>いつ・いくら・だれが出したかを、家族みんなで同じように残しておきましょう。</p>
+<div class="tbl"><table class="rec"><tr><th>日付</th><th>金額（円）</th><th>出した人</th><th>子ども名義の口座へ移した日</th><th>メモ</th></tr><tr><td><input type="text" data-keep="g1d" aria-label="日付"></td><td><input type="text" data-keep="g1m" aria-label="金額（円）"></td><td><input type="text" data-keep="g1w" aria-label="出した人"></td><td><input type="text" data-keep="g1t" aria-label="子ども名義の口座へ移した日"></td><td><input type="text" data-keep="g1n" aria-label="メモ"></td></tr><tr><td><input type="text" data-keep="g2d" aria-label="日付"></td><td><input type="text" data-keep="g2m" aria-label="金額（円）"></td><td><input type="text" data-keep="g2w" aria-label="出した人"></td><td><input type="text" data-keep="g2t" aria-label="子ども名義の口座へ移した日"></td><td><input type="text" data-keep="g2n" aria-label="メモ"></td></tr><tr><td><input type="text" data-keep="g3d" aria-label="日付"></td><td><input type="text" data-keep="g3m" aria-label="金額（円）"></td><td><input type="text" data-keep="g3w" aria-label="出した人"></td><td><input type="text" data-keep="g3t" aria-label="子ども名義の口座へ移した日"></td><td><input type="text" data-keep="g3n" aria-label="メモ"></td></tr><tr><td><input type="text" data-keep="g4d" aria-label="日付"></td><td><input type="text" data-keep="g4m" aria-label="金額（円）"></td><td><input type="text" data-keep="g4w" aria-label="出した人"></td><td><input type="text" data-keep="g4t" aria-label="子ども名義の口座へ移した日"></td><td><input type="text" data-keep="g4n" aria-label="メモ"></td></tr><tr><td><input type="text" data-keep="g5d" aria-label="日付"></td><td><input type="text" data-keep="g5m" aria-label="金額（円）"></td><td><input type="text" data-keep="g5w" aria-label="出した人"></td><td><input type="text" data-keep="g5t" aria-label="子ども名義の口座へ移した日"></td><td><input type="text" data-keep="g5n" aria-label="メモ"></td></tr></table></div>
+<p class="cl">5行まで書けます。もっと残したいときは、PDFを印刷して使ってください（11行あります）。</p>
+<div class="note">【目安】贈与税の１１０万円は、受け取る子ども１人あたり、１年間にもらった合計で見ます。親・祖父母からの分は合算です。毎年同じ額を前もって決めて渡すと、定期贈与とみなされる可能性があります。どう扱われるかは状況によって変わります。迷ったら、税務署や税理士に確認してください。</div>
+<h3 class="cg">祖父母に伝えること（チェック）</h3>
+<ul class="chk"><li><label><input type="checkbox" id="g1"><span>入れたお金は、高校3年生の1月ごろまで、原則引き出せない</span></label></li><li><label><input type="checkbox" id="g2"><span>いつ・いくら・だれが出したかを、記録に残す</span></label></li><li><label><input type="checkbox" id="g3"><span>毎年同じ額を前もって決めるかどうかは、税務署や税理士に確認する</span></label></li></ul>
+</section>
+
+<section id="s4"><h2>シート4　口座づくりチェックリストと、家族で決めたこと</h2>
+<p>2026年12月時点。受付状況・必要書類は会社ごとに違うので、公式ページで確認しましょう。</p>
+<ul class="chk"><li><label><input type="checkbox" id="k1"><span>管理する人を決めた（親権者など。書面で委任すれば二親等以内の親族も可）</span></label></li><li><label><input type="checkbox" id="k2"><span>親権者全員の同意書が必要かどうか、会社に確認した</span></label></li><li><label><input type="checkbox" id="k3"><span>会社を決めた（１人１社。子どもの間は変更できない）</span></label></li><li><label><input type="checkbox" id="k4"><span>会社の受付開始日と、買付が始まる日（２０２７年１月から）を確認した</span></label></li><li><label><input type="checkbox" id="k5"><span>必要書類を確認した（住民票・戸籍・同意書・続柄の書類など。会社ごとに違う）</span></label></li><li><label><input type="checkbox" id="k6"><span>積立の設定方法と、金額を後から変えられるかを確認した</span></label></li><li><label><input type="checkbox" id="k7"><span>毎月の金額を決めた（上限は年６０万円＝月５万円。無理のない額で）</span></label></li></ul>
+<label class="memo"><span>会社名・受付開始日・必要書類のメモ</span><textarea rows="3" data-keep="s4memo1"></textarea></label>
+<h3 class="cg">家族で決めたこと</h3>
+<label class="fld"><span>管理する人</span><span class="in"><input type="text" inputmode="text" data-keep="d1"></span></label><label class="fld"><span>会社</span><span class="in"><input type="text" inputmode="text" data-keep="d2"></span></label><label class="fld"><span>毎月の金額</span><span class="in"><input type="text" inputmode="text" data-keep="d3"><em>円</em></span></label>
+<label class="fld"><span>祖父母への伝え方（引き出せない時期・記録）</span><span class="in"><input type="text" inputmode="text" data-keep="d4"></span></label><label class="fld"><span>決めた日</span><span class="in"><input type="text" inputmode="text" data-keep="d5"></span></label>
+<label class="memo"><span>メモ</span><textarea rows="3" data-keep="s4memo2"></textarea></label>
+</section>
+
+</main>
+<footer><div class="wrap">
+<div class="std">公式LINEでできること: ① 特典の受け取り　② 本の使い方・誤記のご連絡（受付フォームをご案内します）。※ 個別の投資・税務・法律のご相談にはお答えしていません。</div>
+<p>このシートは、制度の整理と記録のための書き込み用です。どの商品をいくら買うか等の個別の投資のご相談、贈与税・申告などの税務のご相談、法律のご相談にはお答えできません。ご自身の状況は、証券会社・税務署・税理士など専門家にお問い合わせください。</p>
+<p>2026年12月時点の情報です。最新は各社・公式ページで確認してください。</p>
+<p>この特典は本書の補足資料です。受け取りは任意です。特典の配布方法は、予告なく変更・終了する場合があります。</p>
+</div></footer>
+<script>
+(function(){
+  var KEY='kodomo-nisa-sheet-v1';
+  var saved={};
+  try{ saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ saved={}; }
+  var checks=[].slice.call(document.querySelectorAll('input[type=checkbox]'));
+  var fields=[].slice.call(document.querySelectorAll('[data-keep]'));
+  var out=document.getElementById('done');
+  function count(){ var n=checks.filter(function(b){return b.checked;}).length; out.textContent=n+' / '+checks.length; }
+  function save(){
+    var o={c:{},f:{}};
+    checks.forEach(function(b){ if(b.checked) o.c[b.id]=1; });
+    fields.forEach(function(f,i){
+      var k=f.getAttribute('data-keep')+'#'+i;
+      if(f.type==='radio'){ if(f.checked) o.f[k]=1; } else if(f.value){ o.f[k]=f.value; }
+    });
+    try{ localStorage.setItem(KEY, JSON.stringify(o)); }catch(e){}
+  }
+  if(saved.c){ checks.forEach(function(b){ if(saved.c[b.id]) b.checked=true; }); }
+  if(saved.f){ fields.forEach(function(f,i){
+    var k=f.getAttribute('data-keep')+'#'+i;
+    if(saved.f[k]!==undefined){ if(f.type==='radio') f.checked=true; else f.value=saved.f[k]; }
+  }); }
+  checks.forEach(function(b){ b.addEventListener('change', function(){ count(); save(); }); });
+  fields.forEach(function(f){ f.addEventListener('input', save); f.addEventListener('change', save); });
+  document.getElementById('reset').addEventListener('click', function(){
+    if(!window.confirm('書き込みとチェックをすべて消しますか？')) return;
+    checks.forEach(function(b){ b.checked=false; });
+    fields.forEach(function(f){ if(f.type==='radio') f.checked=false; else f.value=''; });
+    count(); save();
+  });
+  count();
+})();
+</script>
+</body>
+</html>
